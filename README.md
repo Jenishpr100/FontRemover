@@ -1,6 +1,6 @@
 # I Hate Fonts
 
-## v1.0.0 - Released (Somehow)
+## v1.1.0 - Released
 - Do not expect updates unless theres a bug.
 
 > ⚠️ **WARNING:** This mod is currently vibe-coded and unstable. Expect bugs, and possibly questionable life choices.
